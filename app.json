@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "Forge Fitness",
+    "slug": "forge-fitness",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "forgefitness",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "backgroundColor": "#0A0A0F",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.forge.fitness",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Forge uses the camera to analyse meals, scan barcodes and identify gym machines.",
+        "NSPhotoLibraryUsageDescription": "Forge uses your photo library for your profile photo and progress photos.",
+        "UIBackgroundModes": ["audio"]
+      }
+    },
+    "android": {
+      "package": "com.forge.fitness",
+      "edgeToEdgeEnabled": true,
+      "permissions": ["CAMERA", "POST_NOTIFICATIONS", "VIBRATE"]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0A0A0F",
+          "imageWidth": 200
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Forge uses the camera to analyse meals, scan barcodes and identify gym machines."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#6C63FF"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
